@@ -10,6 +10,15 @@ document.querySelector('#summary').textContent = `มีอุปกรณ์ ${
 const list = document.querySelector('#equipment-list')
 items.forEach(item => {
   const li = document.createElement('li')
-  li.textContent = `${item.name} – ${item.available ? 'ว่าง' : 'ถูกยืม'}`
+
+  const nameSpan = document.createElement('span')
+  nameSpan.textContent = item.name
+
+  const statusText = item.available ? 'ว่าง' : 'ถูกยืม'
+  const badge = document.createElement('span')
+  badge.textContent = statusText
+  badge.className = `badge ${item.available ? 'badge-available' : 'badge-borrowed'}`
+
+  li.append(nameSpan, document.createTextNode(' – '), badge)
   list.appendChild(li)
 })
