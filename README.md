@@ -150,4 +150,4 @@ git pull
 
 ทำต่อที่บ้านได้ ต้อง push ให้ครบ และส่งใน Google Classroom ภายในศุกร์ที่ 4 ธ.ค. 2569 เวลา 23:59 น.
 
-บันทึกของฉัน Prasobchok Manjai 6706021610311
+บันทึกของฉัน Prasobchok Manjai 
