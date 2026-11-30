@@ -23,6 +23,10 @@ h1 {
   margin-bottom: 4px;
 }
 
+h2 {
+color: #2ef306;
+}
+
 #developer {
   color: #666;
   font-size: 0.9rem;
